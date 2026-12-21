@@ -1,3 +1,6 @@
+<?php
+include 'visitor/function/AboutFunction.php'
+?>
 <section id="about" class="about section">
     <!-- Section Title -->
     <div class="container section-title" data-aos="fade-up">
@@ -8,35 +11,29 @@
     <div class="container" data-aos="fade-up" data-aos-delay="100">
         <div class="row gy-4 justify-content-between">
             <div class="col-lg-4 profile-img align-self-start">
-                <img src="visitor/template/assets/img/profile-img.jpg" class="img-fluid" alt="" />
+                <img src="admin/asset/img/<?= $data['gambar']  ?>" alt="" data-aos="fade-in" />
             </div>
             <div class="col-lg-7 content">
                 <h3>
-                    Im a ux /ui designer austin based who loves clean, simple &amp;
-                    unique design. i also enjoy crafting brand identities, icons,
-                    &amp; ilustration work.
+                    Halo! Saya siswa SMKN 1 Sanden jurusan Rekayasa Perangkat Lunak yang suka belajar bikin website.
                 </h3>
                 <p>
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-                    eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                    Saya masih dalam tahap belajar dan sangat tertarik dengan dunia pengembangan web.
+                    Saya senang bekerja sama dalam tim maupun mandiri, dan memiliki semangat tinggi
+                    untuk terus belajar serta meningkatkan kemampuan di bidang web dan aplikasi.
                 </p>
                 <ul>
                     <li>
                         <i class="bi bi-check2-all"></i>
-                        <span>Ullamco laboris nisi ut aliquip ex ea commodo
-                            consequat.</span>
+                        <span>Belajar HTML, CSS, PHP &amp; MySQL untuk bikin website.</span>
                     </li>
                     <li>
                         <i class="bi bi-check2-all"></i>
-                        <span>Duis aute irure dolor in reprehenderit in voluptate
-                            velit.</span>
+                        <span>Suka desain web yang simple, rapi, dan mudah dipakai.</span>
                     </li>
                     <li>
                         <i class="bi bi-check2-all"></i>
-                        <span>Ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                            Duis aute irure dolor in reprehenderit in voluptate trideta
-                            storacalaperda mastiro dolore eu fugiat nulla
-                            pariatur.</span>
+                        <span>Terbiasa kerja tim di proyek sekolah dan bisa kerja mandiri.</span>
                     </li>
                 </ul>
             </div>

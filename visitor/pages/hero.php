@@ -1,8 +1,11 @@
+<?php
+include 'visitor/function/HeroFunction.php'
+?>
 <section id="hero" class="hero section dark-background">
-    <img src="visitor/template/assets/img/hero-bg.jpg" alt="" data-aos="fade-in" />
+    <img src="admin/asset/img/<?= $data['gambar']  ?>" alt="" data-aos="fade-in" />
 
     <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <h2>Alex Smith<br /></h2>
+        <h2>Lutfiana Nurmasari<br /></h2>
         <p>
             I'm
             <span

@@ -16,8 +16,8 @@
                     <div class="info-item d-flex align-items-center">
                         <i class="bi bi-geo-alt flex-shrink-0"></i>
                         <div>
-                            <h3>Address</h3>
-                            <p>A108 Adam Street, New York, NY 535022</p>
+                            <h3>Alamat</h3>
+                            <p>Sapon Sidorejo Lendah Kulon Progo</p>
                         </div>
                     </div>
                 </div>
@@ -27,8 +27,8 @@
                     <div class="info-item d-flex align-items-center">
                         <i class="bi bi-telephone flex-shrink-0"></i>
                         <div>
-                            <h3>Call<br /></h3>
-                            <p>+1 5589 55488 55</p>
+                            <h3>Telepon<br /></h3>
+                            <p>+6281548426119</p>
                         </div>
                     </div>
                 </div>
@@ -39,25 +39,36 @@
                         <i class="bi bi-envelope flex-shrink-0"></i>
                         <div>
                             <h3>Email</h3>
-                            <p>info@example.com</p>
+                            <p>lutfiananurmasari@gmail.com</p>
                         </div>
                     </div>
                 </div>
                 <!-- End Info Item -->
             </div>
         </div>
+        <?php
+        require 'visitor/function/ContactFunction.php';
 
+        if (isset($_POST['submit'])) {
+            if (tambah($_POST) > 0) {
+                echo "<script>
+                alert('Pesan anda berhasil terkirim');
+                document.location.href = 'index.php';
+              </script>";
+            } else {
+                echo "<script>alert('Pesan anda gagal terkirim');</script>";
+            }
+        }
+        ?>
         <form
-            action="forms/contact.php"
             method="post"
-            class="php-email-form"
-            data-aos="fade-up"
-            data-aos-delay="300">
+            class="form-control">
             <div class="row gy-4">
                 <div class="col-md-6">
                     <input
                         type="text"
-                        name="name"
+                        name="nama_pengirim"
+                        id="nama_pengirim"
                         class="form-control"
                         placeholder="Your Name"
                         required="" />
@@ -67,7 +78,9 @@
                     <input
                         type="email"
                         class="form-control"
-                        name="email"
+                        name="email_pengirim"
+                        id="email_pengirim"
+
                         placeholder="Your Email"
                         required="" />
                 </div>
@@ -76,7 +89,8 @@
                     <input
                         type="text"
                         class="form-control"
-                        name="subject"
+                        name="subjek"
+                        id="subjek"
                         placeholder="Subject"
                         required="" />
                 </div>
@@ -84,20 +98,16 @@
                 <div class="col-md-12">
                     <textarea
                         class="form-control"
-                        name="message"
+                        name="pesan"
+                        id="pesan"
                         rows="6"
                         placeholder="Message"
                         required=""></textarea>
                 </div>
 
                 <div class="col-md-12 text-center">
-                    <div class="loading">Loading</div>
-                    <div class="error-message"></div>
-                    <div class="sent-message">
-                        Your message has been sent. Thank you!
-                    </div>
 
-                    <button type="submit">Send Message</button>
+                    <button type="submit" name="submit">Send Message</button>
                 </div>
             </div>
         </form>
